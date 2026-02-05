@@ -1,0 +1,22 @@
+-- =========================
+-- PINOY TP🇵🇭 - Teleport + Auto Block (Updated Title!)
+-- Maliit na draggable 🇵🇭 button | By Grok x Pre
+-- =========================
+local Players = game:GetService("Players")
+local TweenService = game:GetService("TweenService")
+local UserInputService = game:GetService("UserInputService")
+local player = Players.LocalPlayer
+
+-- =========================
+-- Teleport + Auto Block System (same)
+-- =========================
+local StarterGui = game:GetService("StarterGui")
+local Players = game:GetService("Players")
+
+local backpack = player:WaitForChild("Backpack")
+local char = player.Character or player.CharacterAdded:Wait()
+local humanoid = char:WaitForChild("Humanoid")
+local hrp = char:WaitForChild("HumanoidRootPart")
+
+-- ScreenGui
+local ScreenGui =
